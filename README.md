@@ -17,6 +17,12 @@ Real-time dashboard for a family of stock trading bots that run on paper or simu
 
 `React` `Vite` `Supabase` `n8n`
 
+### [Domain Security Check](https://github.com/AndresFigueroa24/Cybersecurity_assestment)
+
+Checks the public security setup of a domain or IP (email and DNS records, TLS, web headers, blocklists) and reports what to fix first. Runs from the command line or in a local web page.
+
+`Python` `DNS` `TLS` `Cybersecurity`
+
 ### [AI & Visualization Lab](https://github.com/AndresFigueroa24/AI_visualization)
 
 Team project at JKU that investigates how a YOLO26n object detector fails on Pascal VOC, first as a black box and then by looking inside the network.
